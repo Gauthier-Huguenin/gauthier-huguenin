@@ -30,6 +30,7 @@
 - **[impots-tax](https://github.com/Gauthier-Huguenin/impots-tax)** (archived): sourced French tax data, bilingual rendering, Docker deployment and an n8n-to-GitHub reporting pipeline. Open source under MIT, free for anyone to fork and reuse.
 - **[GPT-5.6 frontend comparison](https://github.com/Gauthier-Huguenin/haribo-gpt-5.6-comparison)**: one prompt, three independent Codex sessions, unedited outputs and reproducible artifact measurements.
 - **[+33 Chrome extension](https://github.com/Gauthier-Huguenin/PLUS33-App)**: a published utility for normalizing French telephone numbers locally.
+- **[AppleTV Wake for Android TV](https://github.com/Gauthier-Huguenin/appletv-wake-android-tv)**: an Android TV app that turns the TV on when the Apple TV wakes (Apple's Companion protocol, ported from pyatv) and switches to a second HDMI device on a double press of mute. Built in an afternoon for a TCL set whose remote broke.
 
 
 ## Selected writing
@@ -47,6 +48,7 @@
 
 ### Under review
 
+- [Gathin23/cleanyourtv #1683](https://github.com/Gathin23/cleanyourtv/pull/1683): list AppleTV Wake for Android TV in the community showcase.
 - [can1357/oh-my-pi #13875](https://github.com/can1357/oh-my-pi/pull/13875): add the Mistral Vibe browser sign-in login to the built-in `mistral` provider, so subscriptions bill on the plan quota instead of API credits.
 - [NousResearch/hermes-agent #70104](https://github.com/NousResearch/hermes-agent/pull/70104): update Grok Build model selection and permission configuration guidance.
 - [romainsimon/paperasse #63](https://github.com/romainsimon/paperasse/pull/63): add a tested, read-only Pennylane Company API v2 transaction fetcher.
