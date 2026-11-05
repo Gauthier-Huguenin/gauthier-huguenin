@@ -56,6 +56,9 @@
 - [hardikpandya/stop-slop #52](https://github.com/hardikpandya/stop-slop/pull/52): add Hermes and bilingual writing support.
 - [cfdude/mcp-namecheap #11](https://github.com/cfdude/mcp-namecheap/pull/11): repair the published npm executable and refresh setup documentation.
 - [yusufipk/imagen-openrouter #3](https://github.com/yusufipk/imagen-openrouter/pull/3): add current image models and provider mappings.
+- [0xSero/ascii-art #1](https://github.com/0xSero/ascii-art/pull/1): add a `requirements.txt` so the skill's Python dependencies install from one file.
+- [0xSero/ascii-art #2](https://github.com/0xSero/ascii-art/pull/2): validate scene JSON in `build_scene.py` up front, naming the missing keys instead of a raw `KeyError`.
+- [0xSero/ascii-art #3](https://github.com/0xSero/ascii-art/pull/3): accept SVG input in `photo_dots.py`, rasterizing headlessly via the playwright build the skill already depends on.
 
 Items under review are not presented as accepted until the maintainers merge them.
 
