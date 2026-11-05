@@ -57,7 +57,6 @@
 - [0xSero/ascii-art #1](https://github.com/0xSero/ascii-art/pull/1): add a `requirements.txt` so the skill's Python dependencies install from one file.
 - [0xSero/ascii-art #2](https://github.com/0xSero/ascii-art/pull/2): validate scene JSON in `build_scene.py` up front, naming the missing keys instead of a raw `KeyError`.
 - [0xSero/ascii-art #3](https://github.com/0xSero/ascii-art/pull/3): accept SVG input in `photo_dots.py`, rasterizing headlessly via the playwright build the skill already depends on.
-- [NousResearch/hermes-official-plugins #294](https://github.com/NousResearch/hermes-official-plugins/pull/294): fix the Claude subscription provider failing every turn when an `ANTHROPIC_API_KEY` is set for the API-key route — the conflicting keys are stripped from the child env instead (repro live on a hosted Hermes instance, closes #157).
 
 Items under review are not presented as accepted until the maintainers merge them.
 
