@@ -51,6 +51,7 @@
 
 ### Under review
 
+- [nightly-labs/openbot #20153](https://github.com/nightly-labs/openbot/pull/20153): skip HTTP MCP servers for ACP agents that do not advertise them, so a stdio-only agent keeps working with the built-in GitHub connector.
 - [nightly-labs/openbot #19959](https://github.com/nightly-labs/openbot/pull/19959): make the `install_local_skill` refusal on changed files actionable, telling the agent that only the user can confirm the replacement.
 - [NousResearch/hermes-agent #70104](https://github.com/NousResearch/hermes-agent/pull/70104): update Grok Build model selection and permission configuration guidance.
 - [hardikpandya/stop-slop #52](https://github.com/hardikpandya/stop-slop/pull/52): add Hermes and bilingual writing support.
